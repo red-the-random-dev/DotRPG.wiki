@@ -1,5 +1,5 @@
 Modules:
-1. [.Objects]
+1. [.Objects](https://github.com/red-the-random-dev/DotRPG/wiki/.Objects)
 + .Objects.Complexity (undone)
 + .Objects.Dynamics
 
